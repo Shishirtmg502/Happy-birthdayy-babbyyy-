@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html">Home</a>
+  <a href="letter.html">The Letter</a>
+  <a href="story.html">Our Story</a>
+  <a href="gallery.html" class="active">Gallery</a>
+</nav>
+
+<div class="music-toggle" id="musicToggle" role="button" aria-label="Toggle ambient music" tabindex="0">
+  <div class="bars"><span></span><span></span><span></span></div>
+</div>
+
+<section class="page-hero">
+  <span class="eyebrow">a few frames</span>
+  <h1>Moments worth keeping</h1>
+  <p class="sub">Once again Happy birthday my wifee🎂.Lovee yaaaaa.</p>
+</section>
+
+<section class="content gallery-section">
+  <div class="grid" id="galleryGrid">
+    <!-- Put photo1.jpg ... photo6.jpg in this same folder. If a file is missing, a placeholder shows instead so nothing looks broken. -->
+    <div class="photo reveal"><img src="photo1.jpg" alt="us" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"><div class="ph-inner" style="display:none;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5.5-5-9.5 8"/></svg><span>photo1.jpg</span></div></div>
+    <div class="photo reveal"><img src="photo2.jpg" alt="us" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"><div class="ph-inner" style="display:none;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5.5-5-9.5 8"/></svg><span>photo2.jpg</span></div></div>
+    <div class="photo reveal"><img src="photo3.jpg" alt="us" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"><div class="ph-inner" style="display:none;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5.5-5-9.5 8"/></svg><span>photo3.jpg</span></div></div>
+    <div class="photo reveal"><img src="photo4.jpg" alt="us" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"><div class="ph-inner" style="display:none;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5.5-5-9.5 8"/></svg><span>photo4.jpg</span></div></div>
+    <div class="photo reveal"><img src="photo5.jpg" alt="us" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"><div class="ph-inner" style="display:none;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5.5-5-9.5 8"/></svg><span>photo5.jpg</span></div></div>
+    <div class="photo reveal"><img src="photo6.jpg" alt="us" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"><div class="ph-inner" style="display:none;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5.5-5-9.5 8"/></svg><span>photo6.jpg</span></div></div>
+  </div>
+</section>
+
+<section class="closing">
+  <span class="kicker reveal">last thing</span>
+  <h2 class="reveal">Happy Birthday, my love.</h2>
+  <p class="reveal">I hope today feels exactly as soft and celebrated as you deserve. Here's to another year of us.</p>
+  <div class="wax reveal">xo</div>
+</section>
+
+<footer class="site-footer">made with love, for you latiii &middot; </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
